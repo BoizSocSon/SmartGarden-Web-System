@@ -1,0 +1,41 @@
+deviceName,temperature,airHumidity,light,soilMoisture,notes
+Cây 1,25.5,65,80,55,Normal conditions
+Cây 1,26.2,68,85,52,Good growth
+Cây 1,27.1,70,90,50,Optimal
+Cây 1,28.5,72,95,48,Slightly warm
+Cây 1,29.8,75,100,45,Warm - needs light attention
+Cây 1,30.2,78,98,42,Hot day
+Cây 1,29.5,76,92,44,Cooling down
+Cây 1,28.8,74,88,47,Back to normal
+Cây 2,22.3,55,60,65,Shaded location
+Cây 2,23.1,58,65,63,Less light
+Cây 2,24.0,60,70,61,Moderate conditions
+Cây 2,25.2,63,75,58,Improving
+Cây 2,26.5,66,80,55,Good
+Cây 2,27.1,68,82,53,Getting better
+Cây 2,26.4,65,78,56,Stable
+Cây 2,25.8,62,72,58,Evening cooling
+Hoa Hồng Đỏ,20.5,50,45,75,Cool - needs water
+Hoa Hồng Đỏ,21.2,52,50,73,Morning - wet soil
+Hoa Hồng Đỏ,22.0,54,55,71,Gradually warming
+Hoa Hồng Đỏ,22.8,56,60,68,Mid-day
+Hoa Hồng Đỏ,23.5,58,65,66,Afternoon
+Hoa Hồng Đỏ,24.1,60,68,64,Peak warmth
+Hoa Hồng Đỏ,23.6,58,63,67,Evening
+Hoa Hồng Đỏ,23.0,56,58,69,Night cooling
+Lan Trắng,23.8,60,70,60,Tropical conditions
+Lan Trắng,24.5,62,75,58,Moist environment
+Lan Trắng,25.2,64,80,56,Humid and bright
+Lan Trắng,26.0,67,85,53,Peak warmth
+Lan Trắng,26.8,70,88,50,Hot - reduce watering
+Lan Trắng,27.2,72,90,48,Very warm
+Lan Trắng,26.5,69,85,51,Cooling
+Lan Trắng,25.8,66,80,54,Evening
+Xương Rồng,18.5,30,95,45,Desert plant - dry
+Xương Rồng,19.2,32,98,43,Bright light
+Xương Rồng,20.0,35,100,40,Very dry conditions
+Xương Rồng,21.5,38,99,38,Extreme heat and dryness
+Xương Rồng,22.8,40,96,35,Very dry soil - drought
+Xương Rồng,23.5,42,94,33,Peak - minimal water
+Xương Rồng,22.8,40,92,35,Stabilizing
+Xương Rồng,21.5,38,90,38,Cooling down
